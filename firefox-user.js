@@ -214,28 +214,27 @@ user_pref("findbar.highlightAll", true);
 // visit https://github.com/yokoffing/Betterfox/wiki/Optional-Hardening
 // Enter your personal overrides below this line:
 
-// PREF: delete all browsing data on shutdown
-// user_pref("privacy.sanitize.sanitizeOnShutdown", true);
-user_pref("privacy.clearOnShutdown_v2.cache", true);
-// user_pref("privacy.clearOnShutdown_v2.cookiesAndStorage", true);
-user_pref("privacy.clearOnShutdown_v2.browsingHistoryAndDownloads", true);
-user_pref("privacy.clearOnShutdown_v2.downloads", true); // [HIDDEN]
-// user_pref("privacy.clearOnShutdown_v2.formdata", true);
+// PREF: hide site shortcut thumbnails on New Tab page
+user_pref("browser.newtabpage.activity-stream.feeds.topsites", false);
 
-// PREF: after crashes or restarts, do not save extra session data
-// such as form content, scrollbar positions, and POST data
-user_pref("browser.sessionstore.privacy_level", 2);
+// PREF: hide weather on New Tab page
+user_pref("browser.newtabpage.activity-stream.showWeather", false);
 
-// PREF: re-enable search and form history
-// This is trivial if you're sanitizing after every session.
-user_pref("browser.formfill.enable", true);
+// PREF: hide dropdown suggestions when clicking on the address bar
+user_pref("browser.urlbar.suggest.topsites", false);
 
 user_pref("browser.tabs.tabClipWidth", 999999999);
 user_pref("toolkit.tabbox.switchByScrolling", true);
-user_pref("browser.uidensity", 1);
-user_pref("browser.newtabpage.enabled", false);
-user_pref("browser.startup.page", 0);
-user_pref("browser.startup.homepage", "about:blank");
+user_pref("browser.uidensity", 0);
+// user_pref("browser.newtabpage.enabled", false);
+// user_pref("browser.startup.page", 0);
+// user_pref("browser.startup.homepage", "about:blank");
+user_pref("browser.tabs.groups.enabled", false);
+
+user_pref("browser.urlbar.autoFill", false);
+user_pref("browser.urlbar.suggest.bookmark", false);
+user_pref("browser.urlbar.suggest.openpage", false);
+user_pref("browser.urlbar.suggest.recentsearches", false);
 
 /****************************************************************************
  * END: BETTERFOX                                                           *

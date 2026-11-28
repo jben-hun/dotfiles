@@ -9,6 +9,7 @@ window#waybar {
 #battery,
 #pulseaudio,
 #custom-pomo,
+#custom-home,
 #custom-uair,
 #workspaces,
 #clock {
@@ -35,6 +36,11 @@ window#waybar {
 
 #clock {
     padding-right: 8px;
+}
+
+#custom-home {
+    padding-right: 7px;
+    padding-top: 0;
 }
 
 #layout,

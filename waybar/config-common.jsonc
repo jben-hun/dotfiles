@@ -3,11 +3,17 @@
   "position": "bottom",
   "height": 30,
 
-  "modules-right": ["tray", "battery", "pulseaudio", "custom/uair", "clock"],
+  "modules-right": ["tray", "battery", "pulseaudio", "custom/uair", "custom/home", "clock"],
 
   "tray": {
     "icon-size": 25,
     "show-passive-items": true,
+  },
+
+  "custom/home": {
+    // "exec": "whoami",
+    "exec": "[ \"$(whoami)\" = \"jben\" ] && echo  || echo ",
+    "interval": "once",
   },
 
   "battery": {

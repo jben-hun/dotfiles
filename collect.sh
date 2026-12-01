@@ -2,6 +2,7 @@
 
 # firefox
 cp ~/.firefox-user.js firefox-user.js
+cp ~/.firefox-userChrome.css firefox-userChrome.css
 
 # bash
 cp ~/.shared.bashrc shared.bashrc

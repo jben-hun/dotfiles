@@ -1,0 +1,9 @@
+.tabbrowser-tab > .tab-stack > .tab-content[pinned][titlechanged]:not([selected="true"]) {
+  background-image: none !important;
+}
+
+.tab-icon-sound,
+.tab-audio-button,
+.tab-icon-overlay {
+  pointer-events: none !important;
+}

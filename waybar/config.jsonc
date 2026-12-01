@@ -13,6 +13,7 @@
 
   "sway/window": {
     "format": "{app_id}: {title} ({shell})",
+    "tooltip": false,
     "rewrite": {
       "^:  \\(\\)$": "",
     },

@@ -236,8 +236,9 @@ user_pref("browser.urlbar.suggest.bookmark", false);
 user_pref("browser.urlbar.suggest.openpage", false);
 // user_pref("browser.urlbar.suggest.history", true);
 user_pref("browser.urlbar.suggest.recentsearches", false);
-// user_pref("browser.mini-window.enabled", false);
 // user_pref("browser.urlbar.maxRichResults", 1);
+
+user_pref("browser.mini-window.enabled", false);
 
 user_pref("layout.css.prefers-color-scheme.content-override", 0);
 user_pref("browser.toolbars.bookmarks.visibility", "never");

@@ -291,6 +291,7 @@ exec_always sh -c 'pkill -x kanshi; exec kanshi'
 exec udiskie --tray
 exec uair -q
 exec aw-qt
+exec sane-break
 
 set $menu fuzzel
 

@@ -3,7 +3,7 @@
   "position": "bottom",
   "height": 30,
 
-  "modules-right": ["tray", "battery", "pulseaudio", "custom/uair", "custom/home", "clock"],
+  "modules-right": ["tray", "battery", "pulseaudio", "custom/home", "clock"],
 
   "tray": {
     "icon-size": 25,
@@ -47,13 +47,13 @@
   //   "signal": 1,
   // },
 
-  "custom/uair": {
-    "exec": "uairctl fetch '{time}'",
-    "interval": 1,
-    "on-click": "uairctl toggle",
-    "on-click-right": "uairctl next",
-    "tooltip": false,
-  },
+  // "custom/uair": {
+  //   "exec": "uairctl fetch '{time}'",
+  //   "interval": 1,
+  //   "on-click": "uairctl toggle",
+  //   "on-click-right": "uairctl next",
+  //   "tooltip": false,
+  // },
 
   // "custom/pomo": {
   //   "exec": "$HOME/shared-bin/pomo",

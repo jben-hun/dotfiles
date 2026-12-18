@@ -117,3 +117,7 @@ cp sway-portals.conf ~/.config/xdg-desktop-portal
 # qt
 mkdir -p ~/.config/environment.d
 cp 10-qt.conf ~/.config/environment.d
+
+# sane break
+rm -rf ~/.config/SaneBreak
+cp -r zed ~/.config

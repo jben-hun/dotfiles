@@ -111,3 +111,7 @@ cp ~/.config/xdg-desktop-portal/sway-portals.conf sway-portals.conf
 
 # qt
 cp ~/.config/environment.d/10-qt.conf .
+
+# sane break
+rm -rf SaneBreak
+cp -r ~/.config/SaneBreak .
